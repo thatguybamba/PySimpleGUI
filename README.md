@@ -94,3 +94,4 @@ enjoyed watching & helping people create incredible applications.
 If you're a business with a serious partnership that you wish to discuss, email mike@PySimpleGUI.com. 
 
 
+Adding a line to complete 2.12
